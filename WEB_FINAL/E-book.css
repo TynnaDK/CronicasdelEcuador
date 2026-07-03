@@ -1,0 +1,273 @@
+@import url("https://api.fontshare.com/v2/css?f[]=archivo@100,200,300,400,500,600,700&f[]=clash-display@400,500,600,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap");
+
+:root {
+  --font-title: "Montserrat", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #e0dfd0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: #111;
+}
+
+  50% { transform: scale(1.4); opacity: 0.45; }
+}
+
+/* E-book Section */
+
+.ebook-section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 110px 101px 80px;
+  overflow: hidden;
+}
+
+.ebook-grid {
+  width: 100%;
+  max-width: 1500px;
+  display: grid;
+  grid-template-columns: 1fr 520px;
+  gap: 60px;
+  align-items: center;
+}
+
+.ebook-left h1 {
+  font-size: clamp(4rem, 7vw, 7rem);
+  line-height: 0.9;
+  margin-bottom: 28px;
+  font-family: "Monotype Corsiva", "Apple Chancery", "Zapf Chancery", "URW Chancery L", cursive;
+}
+
+.ebook-left p {
+  max-width: 700px;
+  line-height: 2;
+  font-size: 17px;
+  color: #222;
+}
+
+.form-card {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 650px;
+  background: #f5f3e8;
+  border-radius: 34px;
+  padding: 36px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.input-group { margin-bottom: 20px; }
+
+.input-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  height: 62px;
+  border: none;
+  border-radius: 18px;
+  background: #e8e6d6;
+  padding: 0 20px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input-group input:focus {
+  background: #dddbc9;
+  transform: scale(1.01);
+}
+
+.download-btn {
+  width: 100%;
+  height: 64px;
+  border: none;
+  border-radius: 20px;
+  background: #111;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.35s ease;
+}
+
+.download-btn:hover {
+  transform: translateY(-4px);
+  background: #000;
+}
+
+.ebook-right {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.plumi-box {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  border-radius: 40px;
+  background: #f5f3e8;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.08);
+}
+
+.float-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.04);
+  animation: floatCircle 7s ease-in-out infinite;
+}
+
+.float-circle.one { width: 120px; height: 120px; top: 40px; left: 40px; }
+.float-circle.two { width: 70px; height: 70px; bottom: 50px; right: 60px; animation-delay: 2s; }
+
+@keyframes floatCircle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-16px); }
+}
+
+.plumi-gif {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  animation: plumiFloat 5s ease-in-out infinite;
+}
+
+@keyframes plumiFloat {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-18px) rotate(2deg); }
+}
+
+.plumi-bubble {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  max-width: 240px;
+  background: #111;
+  color: white;
+  padding: 22px;
+  border-radius: 26px;
+  line-height: 1.7;
+  font-size: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  z-index: 3;
+}
+
+.plumi-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  left: 40px;
+  width: 24px;
+  height: 24px;
+  background: #111;
+  transform: rotate(45deg);
+}
+
+/* Responsive */
+
+/* ==============================================
+   breakpoints — 1440px base de diseño
+============================================== */
+
+@media (max-width: 1440px) {
+  .ebook-grid { gap: 50px; }
+  .ebook-left h1 { font-size: clamp(4rem, 6vw, 6rem); }
+}
+
+@media (max-width: 1280px) {
+  .ebook-section { padding: 100px 86px 60px; }
+  .ebook-left h1 { font-size: clamp(3.5rem, 5.5vw, 5.5rem); }
+  .plumi-box { height: 580px; }
+}
+
+@media (max-width: 1024px) {
+  .ebook-section { padding: 90px 72px 60px; }
+  .ebook-grid { gap: 40px; grid-template-columns: 1fr 420px; }
+  .ebook-left h1 { font-size: clamp(3rem, 5vw, 4.5rem); }
+  .ebook-left p { font-size: 15px; }
+  .plumi-box { height: 520px; }
+}
+
+@media (max-width: 900px) {
+  .ebook-section { padding: 100px 86px 60px; }
+  .ebook-grid { grid-template-columns: 1fr; }
+  .plumi-box { height: 420px; }
+}
+
+@media (max-width: 768px) {
+  .ebook-section { padding: 90px 24px 60px; }
+  .ebook-left h1 { font-size: clamp(2.5rem, 7vw, 4rem); }
+  .plumi-box { height: 360px; }
+  .plumi-bubble { top: 20px; right: 20px; max-width: 190px; font-size: 0.82rem; }
+  .form-card { padding: 28px; border-radius: 26px; }
+}
+
+@media (max-width: 480px) {
+  .ebook-section { padding: 80px 20px 50px; }
+  .ebook-left h1 { font-size: clamp(2rem, 8vw, 3rem); }
+  .ebook-left p { font-size: 0.88rem; }
+  .plumi-box { height: 300px; }
+  .plumi-bubble { max-width: 160px; font-size: 0.76rem; padding: 16px; }
+  .form-card { padding: 22px; border-radius: 22px; }
+  .input-group input { height: 52px; font-size: 14px; }
+  .download-btn { height: 56px; font-size: 0.88rem; }
+}
+
+@media (max-width: 375px) {
+  .ebook-left h1 { font-size: 30px; }
+  .plumi-box { height: 260px; }
+}
+
+/* pantallas muy grandes: 1920px */
+@media (min-width: 1920px) {
+  .ebook-section { padding: 130px 200px 100px; }
+  .ebook-left h1 { font-size: 120px; }
+  .ebook-left p { font-size: 18px; max-width: 800px; }
+  .plumi-box { height: 780px; }
+  .form-card { padding: 50px; max-width: 750px; }
+  .input-group input { height: 72px; font-size: 18px; }
+  .download-btn { height: 74px; font-size: 18px; }
+}
+
+/* pantallas 2K y 4K: 2560px */
+@media (min-width: 2560px) {
+  .ebook-section { padding: 160px 280px 120px; }
+  .ebook-left h1 { font-size: 160px; }
+  .ebook-left p { font-size: 22px; }
+  .plumi-box { height: 960px; }
+  .form-card { padding: 60px; max-width: 900px; }
+  .input-group input { height: 84px; font-size: 20px; }
+  .download-btn { height: 86px; font-size: 20px; }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descargar E-Book | Cronistas</title>
+  <link rel="stylesheet" href="E-book.css">
+  <link rel="stylesheet" href="shared-nav.css">
+</head>
+<body>
+
+<header class="topnav" id="topnav">
+  <a href="Inicio.html" class="topnav-logo">
+    <img src="Imagenes/Logo/Logo-02.png" alt="Logo Crónicas del Ecuador">
+  </a>
+  <nav class="topnav-links" id="topnav-links">
+    <a href="Acercade.html" class="topnav-item">Acerca de</a>
+    <a href="Creditos.html" class="topnav-item">Créditos</a>
+    <a href="E-book.html" class="topnav-item active">E-BOOK</a>
+  </nav>
+  <button class="topnav-hamburger" id="topnav-hamburger" aria-label="Menú">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<section class="ebook-section">
+  <div class="ebook-grid">
+
+    <div class="ebook-left">
+      <h1>Descarga el E-Book</h1>
+      <p>Completa tus datos para acceder al libro digital interactivo y descubrir más sobre Manuela Sáenz, los acontecimientos históricos y los elementos representativos de aquella época.</p>
+
+      <form class="form-card">
+        <div class="input-group">
+          <label>Nombre completo</label>
+          <input type="text" placeholder="Ingresa tu nombre">
+        </div>
+        <div class="input-group">
+          <label>Correo electrónico</label>
+          <input type="email" placeholder="ejemplo@email.com">
+        </div>
+        <div class="input-group">
+          <label>Institución educativa</label>
+          <input type="text" placeholder="Nombre de tu institución">
+        </div>
+        <button type="button" class="download-btn">Descargar E-Book</button>
+      </form>
+    </div>
+
+    <div class="ebook-right">
+      <div class="plumi-box">
+        <div class="float-circle one"></div>
+        <div class="float-circle two"></div>
+        <div class="plumi-bubble">¡Descarga el E-Book para descubrir más historias, datos curiosos y aventuras del pasado!</div>
+        <img src="Gifs/Plumin_Idle.gif" class="plumi-gif" alt="Plumi">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+<script src="shared-nav.js"></script>
+<script src="E-book.js"></script>
+</body>
+</html>
